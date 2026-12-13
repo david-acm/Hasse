@@ -1,3 +1,5 @@
+> **Archived.** Hoss development continues in [david-acm/hoss](https://github.com/david-acm/hoss), an event-sourced rebuild (Polecat + Wolverine) that ported this repository's game rules and tests. This repository is kept read-only for reference.
+
 [![.NET Core](https://github.com/ardalis/CleanArchitecture/workflows/.NET%20Core/badge.svg)](https://github.com/ardalis/CleanArchitecture/actions)
 
 # Clean Architecture
